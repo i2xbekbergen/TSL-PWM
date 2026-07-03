@@ -51,3 +51,7 @@ a scatter plot of the results after the sweep.
 Results are saved to an `.xlsx` file (`sweep_results_<timestamp>.xlsx` by
 default, or the path given with `--output`) with two columns: the power set
 on the TSL and the corresponding reading from the power meter in dBm.
+
+## License
+
+MIT - see [LICENSE](LICENSE).
